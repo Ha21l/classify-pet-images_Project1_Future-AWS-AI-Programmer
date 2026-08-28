@@ -1,0 +1,40 @@
+Questions regarding Uploaded Image Classification:
+
+1. Did the three model architectures classify the breed of dog in Dog_01.jpg to be the same breed? If not, report the differences in the classifications.
+
+Answer: 
+Yes. All three model architectures classified Dog_01.jpg as the same breed, golden retriever.
+
+2. Did each of the three model architectures classify the breed of dog in Dog_01.jpg to be the same breed of dog as that model architecture classified Dog_02.jpg? If not, report the differences in the classifications.
+
+Answer: Yes. Each of the three model architectures classified Dog_01.jpg and Dog_02.jpg as the same breed, golden retriever. The horizontal flip did not change the predicted breed for any of the three models.
+
+
+3. Did the three model architectures correctly classify Animal_Name_01.jpg and Object_Name_01.jpg to not be dogs? If not, report the misclassifications.
+
+Answer: Yes. All three model architectures correctly classified both Cat_01.jpg and Car_01.jpg as not being dogs. There were no misclassifications for the dog versus non-dog task.
+
+
+4. Based upon your answers for questions 1. - 3. above, select the model architecture that you feel did the best at classifying the four uploaded images. Describe why you selected that model architecture as the best on uploaded image classification.
+
+Answer: I selected ResNet as the best model architecture for the uploaded image classification. ResNet correctly classified both dog images as dogs and gave the same breed, golden retriever, for Dog_01.jpg and Dog_02.jpg. It also correctly identified both Cat_01.jpg and Car_01.jpg as not dogs. However, all three model architectures produced the same results for the four uploaded images, so there was no clear winner based on this small test. ResNet was selected because it performed consistently across all four images.
+
+
+
+Project Results
+
+Project Results
+
+The program was tested using three CNN model architectures: ResNet, AlexNet, and VGG. All three models successfully classified the 40 pet images and produced results that matched the expected results.
+
+CNN Model Architecture | % Not-a-Dog Correct | % Dogs Correct | % Breeds Correct | % Match Labels
+----------------------------------------------------------------------------------------------------
+ResNet                  | 90.0%                | 100.0%         | 90.0%            | 82.5%
+AlexNet                 | 100.0%               | 100.0%         | 80.0%            | 75.0%
+VGG                     | 100.0%               | 100.0%         | 93.3%            | 87.5%
+
+The results address the two main objectives of the project. First, the program identified whether each image was a dog or not a dog. ResNet, AlexNet, and VGG correctly identified all dog images as dogs, with 100.0% accuracy. AlexNet and VGG correctly identified all non-dog images, while ResNet achieved 90.0% accuracy.
+
+Second, the program classified the breeds of the dog images. VGG achieved the highest breed classification accuracy at 93.3%, followed by ResNet at 90.0% and AlexNet at 80.0%.
+
+Based on both objectives, VGG was the best model architecture. It achieved 100.0% accuracy for identifying dogs and non-dogs, and it also achieved the highest dog breed classification accuracy of 93.3%. VGG also had the highest percentage of matching labels at 87.5%.
